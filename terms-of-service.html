@@ -140,7 +140,7 @@
       color: #555;
     }
 
-    .content ul {
+    .content ul, .content ol {
       margin-left: 24px;
       margin-bottom: 16px;
     }
@@ -151,6 +151,19 @@
     }
 
     .content strong {
+      color: #333;
+    }
+
+    .content .keyline {
+      background: #e6f7f9;
+      border-left: 4px solid #00bcd4;
+      border-radius: 0 8px 8px 0;
+      padding: 14px 18px;
+      margin-bottom: 16px;
+    }
+
+    .content .keyline p {
+      margin-bottom: 0;
       color: #333;
     }
 
@@ -294,7 +307,7 @@
         font-size: 15px;
       }
 
-      .content ul {
+      .content ul, .content ol {
         margin-left: 20px;
       }
 
@@ -359,225 +372,154 @@
 
   <!-- Content -->
   <div class="content">
-    <h1>Terms of Service</h1>
-    <p class="updated">Last updated: 19 March 2026</p>
+    <h1>Terms &amp; Conditions</h1>
+    <p class="updated">Last updated: 29 November 2026</p>
+
+    <p>These Terms govern your access to and use of the GEAR marketplace. By creating an account or using GEAR, you agree to these Terms and to our <a href="privacy-policy.html">Privacy Policy</a>. If you do not agree, do not use GEAR.</p>
+    <p>GEAR is operated by <strong>GEAR GROUP PTY LTD</strong> (ABN 81 698 900 131, ACN 698 900 131).</p>
 
     <h2>1. Definitions</h2>
     <ul>
-      <li><strong>"Platform"</strong> means the GEAR mobile application, website, and all related services and features.</li>
-      <li><strong>"App"</strong> means the GEAR mobile application.</li>
-      <li><strong>"Services"</strong> means all services provided by Gear through the Platform.</li>
-      <li><strong>"Buyer"</strong> means a user who purchases or bids on an item listed on the Platform.</li>
-      <li><strong>"Seller"</strong> means a user who lists an item for sale on the Platform.</li>
-      <li><strong>"Listing"</strong> means an item posted for sale on the Platform, including Buy Now, Auction, and Hybrid listings.</li>
-      <li><strong>"Order"</strong> means a completed and paid transaction between a Buyer and a Seller through the Platform.</li>
-      <li><strong>"Order Address"</strong> means the delivery address provided by the Buyer at checkout for an Order.</li>
-      <li><strong>"Payout"</strong> means the transfer of sale proceeds to a Seller's connected Stripe account, after deduction of the Marketplace Fee.</li>
-      <li><strong>"Marketplace Fee"</strong> means the 10% fee charged by Gear on the total sale amount (item price plus shipping).</li>
-      <li><strong>"Buyer Protection"</strong> means the protections provided to Buyers as set out in the Shipping &amp; Protection policy, which is incorporated into these Terms.</li>
-      <li><strong>"Seller Protection"</strong> means the protections provided to Sellers as set out in the Shipping &amp; Protection policy, which is incorporated into these Terms.</li>
-      <li><strong>"Supported Carrier"</strong> means Australia Post, DHL, FedEx, UPS, StarTrack, TNT, Aramex, or Couriers Please.</li>
-      <li><strong>"Tracked Shipping"</strong> means a shipment sent via a Supported Carrier with Valid Tracking.</li>
-      <li><strong>"Valid Tracking"</strong> means a tracking number issued by a Supported Carrier that shows verifiable shipment progress and delivery status.</li>
-      <li><strong>"Delivery Confirmation"</strong> means confirmation that an item has been delivered, established by any of: (a) a tracking status from a Supported Carrier indicating delivery to the Order Address or delivery area; (b) the Buyer confirming receipt in the App; or (c) automatic confirmation by Gear where neither (a) nor (b) occurs within 10 business days of shipment, except where a dispute is open.</li>
-      <li><strong>"Stripe"</strong> means the third-party payment processing platform used by Gear to facilitate payments and payouts.</li>
-      <li><strong>"Stripe Connect"</strong> means the Stripe service that enables Sellers to receive payouts from sales on the Platform.</li>
-      <li><strong>"In-App Payment System"</strong> means the payment system provided through the Platform using Stripe or other approved payment providers.</li>
-      <li><strong>"Auction"</strong> means a Listing where Buyers place bids and the highest valid bidder at the end of the auction period wins the item.</li>
-      <li><strong>"Hybrid Listing"</strong> means a Listing that offers both a Buy Now price and the ability for Buyers to place bids.</li>
-      <li><strong>"Buy Now"</strong> means a fixed-price Listing where a Buyer can purchase the item immediately at the listed price.</li>
-      <li><strong>"Reserve Price"</strong> means a hidden minimum price set by the Seller on an Auction. If bidding does not reach the Reserve Price, the item will not be sold.</li>
-      <li><strong>"Anti-Sniping"</strong> means a feature where the Platform may automatically extend an Auction's end time when a bid is placed within the final minutes, to promote fair bidding.</li>
-      <li><strong>"Off-Platform Transaction"</strong> means any payment, trade, or transaction conducted outside the Platform and its In-App Payment System.</li>
-      <li><strong>"Fraud"</strong> means any activity that Gear reasonably determines to be deceptive, dishonest, or intended to mislead or exploit another user or the Platform, including but not limited to fake listings, false tracking, non-shipment, counterfeit items, or payment abuse.</li>
-      <li><strong>"Prohibited Conduct"</strong> means any behaviour that violates these Terms, applicable laws, or Gear policies, including fraud, harassment, misuse of the Platform, or attempts to bypass fees or protections.</li>
+      <li><strong>GEAR</strong>, <strong>we</strong>, <strong>us</strong>, <strong>our</strong> &mdash; GEAR GROUP PTY LTD (ABN 81 698 900 131, ACN 698 900 131) and the GEAR marketplace application and related services (the <strong>Platform</strong>).</li>
+      <li><strong>User</strong>, <strong>you</strong> &mdash; any person who accesses or uses the Platform. A User may act as a <strong>Buyer</strong>, a <strong>Seller</strong>, or both.</li>
+      <li><strong>Listing</strong> &mdash; an offer by a Seller to sell an <strong>Item</strong> (an automotive part or accessory) on the Platform, by fixed price, by accepting offers, or by auction.</li>
+      <li><strong>Order</strong> &mdash; a completed purchase of an Item by a Buyer from a Seller.</li>
+      <li><strong>Content</strong> &mdash; any text, images or other material a User submits to the Platform.</li>
+      <li><strong>Payment Provider</strong> &mdash; Stripe, our third-party payment processor.</li>
+      <li><strong>Fee</strong> &mdash; the platform fee described in clause 6. <strong>ACL</strong> &mdash; the Australian Consumer Law (Schedule 2 of the Competition and Consumer Act 2010 (Cth)).</li>
     </ul>
 
-    <p>Welcome to <strong>Gear</strong> (the "App"), a marketplace that allows users to buy and sell car parts. By creating an account or using Gear, you agree to these Terms of Service ("Terms"). If you do not agree, do not use the App.</p>
-    <p>Gear is operated by <strong>GEAR GROUP PTY LTD</strong> (ABN 81 698 900 131, ACN 698 900 131).</p>
+    <h2>2. Nature of the Platform &mdash; our role</h2>
+    <div class="keyline">
+      <p><strong>GEAR is a venue that connects buyers and sellers. Every contract for the sale of an Item is formed directly between the Buyer and the Seller. GEAR is not the seller of any Item, is not a party to any sale, and does not acquire, own, possess, inspect, test, endorse or guarantee any Item.</strong></p>
+    </div>
+    <ol>
+      <li>We provide the technology that enables Sellers to list Items and Buyers to find, offer on and pay for them, and we facilitate payment through the Payment Provider.</li>
+      <li>We do not verify, vet, endorse or guarantee any User, Listing, Item, or the accuracy of any Content.</li>
+      <li>Any assistance we may provide &mdash; including holding funds for a limited period, or relaying communications between Users &mdash; is a convenience only and does not make us the seller of, or a party to, any sale, and does not give rise to any guarantee or assumption of responsibility by us for an Item or a transaction.</li>
+    </ol>
 
-    <h2>2. Eligibility</h2>
-    <ul>
-      <li>You are at least 18 years old;</li>
-      <li>You are legally able to enter into contracts;</li>
-      <li>The information you provide is accurate and kept up to date.</li>
-    </ul>
+    <h2>3. Eligibility and accounts</h2>
+    <ol>
+      <li>You must be at least 18 years of age to create an account or use the Platform.</li>
+      <li>You must provide accurate, current and complete information, keep it up to date, and keep your login credentials secure. You are responsible for all activity that occurs under your account.</li>
+      <li>You may hold only one account unless we agree otherwise. To access certain features you may be required to verify your identity, email, phone number or age, including through the Payment Provider's onboarding.</li>
+      <li>We may decline, suspend or close an account in accordance with clause 14.</li>
+    </ol>
 
-    <h2>3. Role of Gear</h2>
-    <p>Gear provides a platform for users to list, buy, and sell car parts. Gear does not own, inspect, or guarantee any items listed on the App. Listings are created by independent third-party sellers. Any contract of sale is between the buyer and the seller, not Gear.</p>
+    <h2>4. Listings and Seller obligations</h2>
+    <p>If you list or sell an Item, you do so as principal. The contract of sale is between you and the Buyer, and you are responsible for the Item and your dealings with the Buyer. You represent, warrant and agree that:</p>
+    <ol type="a">
+      <li><strong>Title.</strong> You own the Item or are otherwise lawfully entitled to sell it, it is not stolen, and it is not a part you are prohibited from selling under clause 11 or any law.</li>
+      <li><strong>Accuracy.</strong> Each Listing accurately and honestly describes the Item, including its condition (new, used or refurbished), any defects, and, where relevant, its write-off origin and any deployment or damage history. Photographs are genuine and of the actual Item. Prices are stated in Australian dollars.</li>
+      <li><strong>Responsibility for the Item.</strong> You are responsible for the Item's quality, safety, condition, description, fitness, any faults, any damage occurring in transit, and the consequences of incorrect installation (including installation by a third party).</li>
+      <li><strong>Compliance.</strong> You comply with all laws applicable to your sale, including product-safety standards, bans and recalls, any licence or registration you require (for example as a second-hand dealer or motor dealer where you sell in trade or commerce), and all packaging and shipping requirements, including the rules governing dangerous goods.</li>
+      <li><strong>Consumer guarantees.</strong> Where you sell in trade or commerce, you are responsible for meeting your own obligations to the Buyer under the ACL, including the consumer guarantees, which cannot be excluded.</li>
+      <li><strong>Content.</strong> You own or are licensed to use all Content you submit, and it does not infringe the rights of any person. You grant us a non-exclusive, royalty-free licence to host, display and use that Content to operate and promote the Platform. You indemnify us in accordance with clause 16 for any claim arising from your Content or Listings.</li>
+      <li><strong>Fulfilment.</strong> You will dispatch each Item within <strong>5 business days</strong> of payment, provide valid tracking, package the Item securely, and honour the Listing.</li>
+    </ol>
 
-    <h2>4. Fees</h2>
-    <p>Gear charges a <strong>10% marketplace fee</strong> on the <strong>total sale amount</strong>, including item price and shipping. This fee is automatically deducted at the time of sale and is non-refundable.</p>
+    <h2>5. Buying, offers and auctions</h2>
+    <ol>
+      <li><strong>Fixed-price.</strong> A Buyer purchases by paying the listed price. A binding contract with the Seller is formed on payment.</li>
+      <li><strong>Offers.</strong> A Buyer may submit an offer and a Seller may accept it. A Seller may accept offers from more than one Buyer on the same Listing; the Listing remains available until a Buyer completes payment, and the first Buyer to complete payment secures the Item, at which point any other accepted offers are cancelled. A Buyer whose offer is accepted has <strong>48 hours</strong> to complete payment, failing which the accepted offer may be cancelled. Repeated failure to pay for accepted offers may result in restrictions on your account.</li>
+      <li><strong>Auctions.</strong> Where an Item is listed for auction, each bid is a binding offer to purchase at the bid amount. At the end of the auction the highest eligible bidder is required to complete payment within <strong>48 hours</strong>. Failure to pay may result in cancellation and restrictions on your account.</li>
+      <li>You must not manipulate pricing, bidding or offers, or bid without the intention to purchase.</li>
+    </ol>
 
-    <h2>5. Payments</h2>
-    <p>Payments are processed by <strong>Stripe</strong>. By using Gear, you also agree to Stripe's terms and policies. Gear does not store complete credit card numbers. We receive tokens and limited payment data from Stripe to facilitate orders and payouts.</p>
+    <h2>6. Payments, fees and payouts</h2>
+    <ol>
+      <li>Payments are processed by the Payment Provider. By transacting on the Platform you also agree to the Payment Provider's terms. We do not store your full card details.</li>
+      <li>When a Buyer pays, the funds are received through the Payment Provider and held for a limited period before being released to the Seller. Funds are ordinarily released to the Seller approximately <strong>3 business days</strong> after delivery is confirmed (see clause 7), and may be held for longer where a dispute has been raised. On release, we deduct a <strong>Fee of 10%</strong> of the sale price and the balance is paid to the Seller.</li>
+      <li><strong>What the Fee is for.</strong> The Fee is charged for operating the Platform and providing secure payment processing through the Payment Provider. It is not a payment for, or a guarantee of, any Item, and is not insurance, buyer protection, or a refund scheme.</li>
+      <li>The holding of funds is a payment-timing and risk-management mechanism only. It does not constitute any guarantee to a Buyer, and does not make us a party to the sale.</li>
+      <li><strong>Chargebacks and reversals.</strong> A Seller is responsible for any chargeback, reversal, refund or shortfall arising from that Seller's sales, and authorises us and the Payment Provider to recover those amounts from the Seller or the Seller's connected payment account.</li>
+      <li>Fees are non-refundable except to the extent required by law.</li>
+    </ol>
 
-    <h2>6. Seller Payouts</h2>
-    <h3>6.1 Payout Setup Requirement</h3>
-    <p>To receive payouts for sales, sellers must complete payout setup through Stripe Connect. If you receive a sale before completing payout setup, you will have <strong>72 hours</strong> to complete setup. If payout setup is not completed within this window, the order will be automatically cancelled and the buyer will be refunded.</p>
+    <h2>7. Shipping, delivery and risk</h2>
+    <ol>
+      <li>The Seller is responsible for arranging and paying for shipping; for selecting a supported carrier and packaging the Item adequately (including meeting dangerous-goods requirements); for arranging any transit cover the Seller considers appropriate; for providing valid tracking; and for lodging any claim with the carrier for loss of, or damage to, an Item in transit. GEAR is not the carrier and is not responsible for the acts, omissions, delays or loss of any carrier.</li>
+      <li><strong>Delivery confirmation.</strong> Delivery is taken to be confirmed when any of the following occurs: (i) carrier tracking shows the Item delivered to the Buyer's address or delivery area; (ii) the Buyer confirms receipt through the Platform; or (iii) automatically, 10 business days after the Item is shipped, where neither (i) nor (ii) has occurred and no dispute is open. Confirmation of delivery determines when held funds may be released to the Seller under clause 6; it is not an assessment by us of the Item.</li>
+      <li>Risk of loss of or damage to an Item in transit sits with the Seller until the Item is delivered to the Buyer or the Buyer's nominated address, except to the extent any non-excludable law provides otherwise.</li>
+    </ol>
 
-    <h3>6.2 Marketplace Fee</h3>
-    <p>Gear charges a <strong>10% marketplace fee</strong> on the total sale amount (item price plus shipping). This fee is automatically deducted from your payout.</p>
+    <h2>8. Returns, refunds and disputes</h2>
+    <div class="keyline" style="background:#f3f1ec;border-left-color:#777;">
+      <p><strong>GEAR does not operate a change-of-mind, returns, exchange or satisfaction-guarantee scheme, and is not responsible for the quality, condition, description or fitness of any Item.</strong></p>
+    </div>
+    <ol>
+      <li>Any return, refund or exchange on the basis of an Item's quality, condition or description is a matter between the Buyer and the Seller, together with any rights the Buyer has against the Seller that cannot be excluded by law (which depend on whether the Seller sells in trade or commerce &mdash; see clause 9). GEAR does not assess the quality or condition of any Item and does not guarantee any outcome.</li>
+      <li><strong>Non-delivery.</strong> Because we hold a Buyer's funds for a limited period before releasing them to the Seller (clause 6), where delivery of an Item is not established &mdash; including where tracking does not show delivery within a reasonable period and the matter is raised with us &mdash; we may return the held funds to the Buyer. This reflects the operation of the payment-holding mechanism (the sale has not been completed), and is not an assessment of the Item, a determination of a quality dispute, or a guarantee to the Buyer.</li>
+      <li>A Buyer may report a problem with an Order through the Platform within <strong>30 days</strong> of delivery. After that period the reporting facility for that Order closes. This is a process facility only and is not a protection, guarantee or refund entitlement.</li>
+      <li>Users should otherwise seek to resolve any issue directly. We may, at our discretion and as a convenience, relay communications between Users.</li>
+    </ol>
 
-    <h3>6.3 Payout Holds &amp; Release Schedule</h3>
-    <p>To protect buyers and maintain marketplace integrity, seller payouts are held until fulfilment is confirmed. Payouts may also be subject to additional verification checks by Stripe or Gear before release.</p>
-    <ul>
-      <li>Delivery Confirmation occurs when carrier tracking shows delivery, when the Buyer confirms receipt in the App, or automatically 10 business days after shipment if neither has occurred (except where a dispute is open).</li>
-      <li>Following Delivery Confirmation, a seller's payout is released after a buffer of 3 business days, provided no dispute, fraud indicator, or policy violation applies.</li>
-      <li>A payout is held for the duration of any open dispute, chargeback, or investigation, and is not released while unresolved.</li>
-      <li>Payouts may be subject to additional verification by Stripe or Gear before release.</li>
-    </ul>
-    <p>Business days exclude weekends (Saturday and Sunday) and are calculated based on Australian Eastern Time.</p>
+    <h2>9. Your rights under the Australian Consumer Law</h2>
+    <ol>
+      <li>Where a Seller supplies an Item in trade or commerce, the consumer guarantees under the ACL apply to that supply and cannot be excluded, restricted or modified. Those guarantees are given by, and are enforceable against, the Seller as the supplier &mdash; not GEAR.</li>
+      <li>Where a Seller is a private individual not acting in trade or commerce, the consumer guarantees generally do not apply, except that the Seller must have clear title to, and the right to sell, the Item.</li>
+      <li>Nothing in these Terms excludes, restricts or modifies any consumer guarantee, right or remedy you have under the ACL or any other law that cannot lawfully be excluded. You can find information about your rights at the Australian Competition and Consumer Commission (accc.gov.au).</li>
+    </ol>
 
-    <h3>6.4 Disputes and Refunds</h3>
-    <p>If an order is disputed or refunded before the payout is released, the pending payout will be voided. If a payout has already been released, Gear reserves the right to recover the funds from the Seller's connected Stripe account or offset the amount against future payouts. Gear reserves the right to hold or delay payouts if there is suspected fraud, policy violations, or ongoing disputes.</p>
+    <h2>10. Used parts &mdash; condition and fitment</h2>
+    <p>Items sold on the Platform, particularly used parts, are sold on an as-is basis and are not certified as roadworthy by GEAR. Checking the suitability, fitment, roadworthiness and regulatory compliance of an Item (including compliance with the Australian Design Rules) before purchase, use or installation is the responsibility of the Buyer and the Buyer's installer.</p>
 
-    <h3>6.5 Payout Processing</h3>
-    <p>Once a payout is released, it will be transferred to your connected Stripe account. The time it takes to reach your bank account depends on your bank and Stripe's processing times, which is typically 1&ndash;2 business days.</p>
+    <h2>11. Prohibited items</h2>
+    <p>You must not list or sell any of the following. We may remove any Listing, report it to the police, the ACCC or another authority, and suspend accounts, at our discretion, though we are under no obligation to monitor Listings:</p>
+    <ol type="a">
+      <li>airbags and airbag inflators or modules of any kind; any recalled airbag (including under the Takata recall); and deployed or damaged airbags;</li>
+      <li>seatbelt pretensioners and any pyrotechnic restraint device;</li>
+      <li>any part subject to an active recall;</li>
+      <li>components bearing a vehicle identification number, chassis number or other identifier; VIN plates; and "odometer-correction" devices;</li>
+      <li>restricted parts from a statutory write-off vehicle;</li>
+      <li>emissions "defeat" devices, including DPF, EGR or SCR delete and blanking kits, catalytic-converter delete pipes, and AdBlue-defeat tuning;</li>
+      <li>second-hand child restraints and child car seats;</li>
+      <li>counterfeit or non-compliant safety parts;</li>
+      <li>catalytic converters, except where provenance is verified;</li>
+      <li>stolen parts, or any Item you cannot establish you are entitled to sell;</li>
+      <li>any Item the sale of which is prohibited by law, or which breaches a mandatory safety standard or ban.</li>
+    </ol>
 
-    <h3>6.6 Auctions &amp; Bidding</h3>
-    <p>Gear may support fixed-price ("Buy Now") listings, auction listings (bidding only), and hybrid listings (Buy Now + bidding). The availability of each option depends on the listing configuration chosen by the seller.</p>
-    <ul>
-      <li><strong>Hybrid fairness:</strong> For hybrid listings, the Buy Now option is disabled once the first bid is placed.</li>
-      <li><strong>Listing lock:</strong> Once a bid has been placed on an auction or hybrid listing, most listing details are locked to protect bidders. Sellers may still add to the description and add new photos, but cannot change core details (title, price, condition, etc.). Listings with active bids cannot be deleted.</li>
-      <li><strong>Anti-sniping:</strong> If a valid bid is placed within the final 5 minutes of an auction, the auction end time may automatically extend by 5 minutes. Total extensions are capped at 60 minutes.</li>
-      <li><strong>Reserve price:</strong> Some auctions may have a reserve price. Gear may indicate whether a reserve has been met, but does not display the reserve amount.</li>
-    </ul>
-    <p><strong>Auction payment window (48 hours):</strong> If you win an auction, you must complete payment within <strong>48 hours</strong> of the auction ending (or by the deadline shown in the App). If payment is not completed within this window, Gear may cancel the order, notify the seller, and the item may be relisted or made available to other buyers.</p>
+    <h2>12. Acceptable use</h2>
+    <p>You must not use the Platform to breach any law; to defraud, harass, abuse or harm any person; to post false or misleading information; to manipulate prices, bids or offers; to avoid Fees; to create multiple accounts to evade restrictions; to collect or scrape data; or to interfere with the operation or security of the Platform.</p>
 
-    <h3>6.7 Offers &amp; Payment</h3>
-    <ul>
-      <li><strong>Offer expiry:</strong> Offers expire after 48 hours if the seller does not respond.</li>
-      <li><strong>Offers and bids:</strong> When a bid is placed on a listing, all pending offers on that listing are automatically cancelled and both buyers and sellers are notified.</li>
-    </ul>
-    <p><strong>Accepted offer payment window (48 hours):</strong> Sellers may accept multiple offers on the same listing. The listing remains active until a buyer completes payment. The first buyer to complete payment secures the item, and any other accepted offers are automatically cancelled. You have <strong>48 hours</strong> from acceptance to complete payment. If payment is not completed within this window, Gear may cancel the accepted offer and notify the buyer.</p>
-    <p>Gear may take account action for repeated non-payment or other misuse, including limiting bidding features, holding payouts, or suspending accounts.</p>
+    <h2>13. Intellectual property</h2>
+    <ol>
+      <li>The GEAR name, logos, software, design and content are owned by or licensed to us and are protected by law. You must not use them without our prior written consent.</li>
+      <li>Sellers are responsible for the Content they submit and give the warranties in clause 4(f).</li>
+      <li>If you believe Content on the Platform infringes your intellectual property, contact us at <strong>support@gearapp.com.au</strong> with details. We will review each valid notice and, where appropriate, remove the Content, and we maintain a policy of restricting or removing Users who repeatedly infringe.</li>
+    </ol>
 
-    <h3>6.8 Ending a Listing Early</h3>
-    <p>Listings with active bids cannot be ended automatically by the seller. In limited circumstances, a seller may submit a request to end a listing early through the App. All such requests are subject to review and approval by Gear before any action is taken.</p>
-    <p>Valid reasons for requesting early ending include:</p>
-    <ul>
-      <li>The item is no longer available;</li>
-      <li>The item has been damaged;</li>
-      <li>There is a material error in the listing;</li>
-      <li>Suspected fraudulent bidding activity; or</li>
-      <li>Other circumstances as determined by Gear (e.g. legal or safety concerns).</li>
-    </ul>
-    <p>If a listing has active bids and less than 12 hours remaining, the seller cannot submit a request to end the listing through the normal request flow. In such cases, only Gear may intervene in exceptional circumstances (e.g. item lost, damaged, legal or safety issue, obvious listing error, or fraud).</p>
-    <p>If a request is approved, Gear will end the listing, cancel all active bids, and notify all affected bidders. If a request is declined, the auction will remain live and the seller will be notified.</p>
-    <p>Gear maintains a full audit log of all end-listing requests, approvals, rejections, and reasons. Repeated or excessive early-ending requests may result in account review or restrictions.</p>
+    <h2>14. Suspension and termination</h2>
+    <ol>
+      <li>You may close your account at any time.</li>
+      <li>We may suspend, restrict or close your account, or remove Content or Listings, where you breach these Terms, where we reasonably consider it necessary to protect Users, the Platform or any person, or where required by law. Where practicable and appropriate we will give notice.</li>
+      <li>Clauses which by their nature should survive termination (including clauses 4(f), 6(e), 9, 13, 15, 16 and 18) survive.</li>
+    </ol>
 
-    <h3>6.9 Listing Deletion</h3>
-    <p>Sellers may delete their own listings, subject to the following restrictions:</p>
-    <ul>
-      <li>A listing <strong>cannot be deleted</strong> if it has active bids. Sellers must use the "Request to End Listing" process described in Section 6.8 instead.</li>
-      <li>A listing <strong>cannot be deleted</strong> if it has any active or unresolved order (including orders with status: paid, processing, awaiting shipment, shipped, payout pending, or dispute open).</li>
-      <li>Deletion is only permitted when there are no active bids <strong>and</strong> all related orders are resolved (cancelled, refunded, completed, delivered, or expired).</li>
-    </ul>
-    <p>These restrictions apply to all listing types, including Buy Now, Auction, and Hybrid listings. Gear may archive deleted listings rather than permanently removing them, in order to maintain transaction records and comply with legal obligations.</p>
+    <h2>15. Disclaimers and limitation of liability</h2>
+    <ol>
+      <li>The Platform is provided on an "as is" and "as available" basis. To the maximum extent permitted by law, we make no representation or warranty about the Platform, any User, any Item, or any transaction, and we are not responsible for the acts or omissions of any User.</li>
+      <li><strong>Nothing in these Terms excludes, restricts or modifies any guarantee, right or remedy you have under the ACL or any other law that cannot lawfully be excluded or limited.</strong></li>
+      <li>To the extent our liability can be limited, and where the relevant law permits, our liability for a failure to comply with a consumer guarantee in respect of services is limited, at our option, to re-supplying the services or paying the cost of having them re-supplied.</li>
+      <li>To the maximum extent permitted by law, our total liability to you in connection with the Platform or a transaction is limited to the amount of Fees you have paid to us in respect of the relevant transaction, and we are not liable for any indirect, incidental, special or consequential loss, or loss of profit, data or goodwill.</li>
+    </ol>
 
-    <h2>7. Shipping, Buyer Protection &amp; Seller Protection</h2>
-    <p>The full details of our shipping, buyer protection, and seller protection policies are set out in the <a href="shipping-and-protection.html"><strong>Shipping &amp; Protection</strong></a> page, which is incorporated into and forms part of these Terms.</p>
+    <h2>16. Indemnity</h2>
+    <p>To the extent permitted by law, you indemnify us against any loss, liability, cost or claim we suffer or incur arising from your breach of these Terms, your Content or Listings, your Items, your dealings with another User, or your breach of any law &mdash; except to the extent caused by our own breach or negligence.</p>
 
-    <h2>8. Refunds and Returns</h2>
-    <p>All sales on Gear are generally final. However, nothing in these Terms excludes, restricts, or modifies any rights you may have under the Australian Consumer Law or other applicable consumer protection laws.</p>
-    <p>Gear provides Buyer Protection in limited circumstances, primarily in cases of verified fraud. Fraud may include a seller failing to ship an item, providing fake or invalid tracking, or sending an item that is completely different from the listing or clearly counterfeit.</p>
-    <p>Outside of these circumstances, refunds or returns are not typically provided.</p>
-    <p>Not covered under Gear's Buyer Protection:</p>
-    <ul>
-      <li>Change of mind;</li>
-      <li>Fitment or compatibility issues;</li>
-      <li>Shipping delays or courier-related issues;</li>
-      <li>Condition disputes that are not materially misleading or fraudulent;</li>
-      <li>Damage caused in transit by the courier (where the seller has complied with shipping requirements).</li>
-    </ul>
-    <p>Nothing in this section limits a Buyer's rights under applicable consumer protection laws.</p>
+    <h2>17. Privacy</h2>
+    <p>We handle personal information in accordance with our <a href="privacy-policy.html">Privacy Policy</a>, which forms part of these Terms.</p>
 
-    <h2>9. Prohibited Listings</h2>
-    <p>Certain parts are dangerous, recalled, or unlawful to resell and must never be listed on Gear. The following items are strictly prohibited:</p>
-    <ul>
-      <li>Airbags and airbag components of any kind, including SRS (Supplemental Restraint System) modules, airbag inflators, and any parts subject to the Takata or any other safety recall;</li>
-      <li>Seatbelts and seatbelt pretensioners, and any other pyrotechnic, explosive, or gas-charged components;</li>
-      <li>Catalytic converters and catalytic converter cores (new, used, or scrap), the resale of which is restricted under emissions and anti-theft laws;</li>
-      <li>Any part currently subject to a manufacturer or regulator safety recall;</li>
-      <li>Stolen parts or items you do not have the right to sell;</li>
-      <li>Counterfeit or fake parts, including replicas sold or implied to be genuine OEM;</li>
-      <li>Items requiring a licence to sell where you do not hold that licence;</li>
-      <li>Illegal modifications, emissions defeat devices, or items that are unlawful to sell in your jurisdiction;</li>
-      <li>Odometer-tampering or immobiliser-bypass tools or devices;</li>
-      <li>Items unrelated to automotive use.</li>
-    </ul>
-    <p>You are solely responsible for ensuring your listings are lawful and safe to sell. Gear screens listings and automatically removes items that appear to be prohibited, and may withhold payouts and suspend or ban accounts that breach this section. Removal by Gear does not make a sale lawful, and does not transfer any of your legal responsibility as the seller to Gear.</p>
-
-    <h2>10. User Conduct</h2>
-    <ul>
-      <li>Scam, mislead, or defraud others;</li>
-      <li>Post false, misleading, or incomplete information;</li>
-      <li>Harass, abuse, or threaten other users;</li>
-      <li>Attempt to bypass Gear's fee system or encourage payment outside the App;</li>
-      <li>Use Gear for any unlawful purpose.</li>
-    </ul>
-
-    <h2>11. Off-Platform Transactions (Strictly Prohibited)</h2>
-    <p>All transactions on Gear must be completed entirely within the Platform using Gear's In-App Payment System.</p>
-    <p>Users must not engage in, attempt, or facilitate any Off-Platform Transaction.</p>
-    <p>Prohibited conduct includes, but is not limited to:</p>
-    <ul>
-      <li>Sharing or requesting personal contact information (including phone numbers, email addresses, or social media handles) for the purpose of arranging transactions outside the Platform;</li>
-      <li>Directing or encouraging another user to complete a transaction outside the Platform, including via external payment methods, websites, or messaging services;</li>
-      <li>Attempting to bypass or avoid Gear's Marketplace Fee;</li>
-      <li>Listing items or communicating in a way intended to move transactions off-platform.</li>
-    </ul>
-    <p>Any Off-Platform Transaction is conducted at the users' own risk and is not covered by Buyer Protection or Seller Protection.</p>
-    <p>Gear may take enforcement action for violations of this policy, including:</p>
-    <ul>
-      <li>Removing listings;</li>
-      <li>Restricting or disabling account features;</li>
-      <li>Holding or reversing payouts;</li>
-      <li>Suspending or permanently banning accounts.</li>
-    </ul>
-    <p>Gear may monitor messages, listings, and activity for the purpose of detecting Off-Platform Transactions, fee circumvention, and fraud prevention, in accordance with our Privacy Policy.</p>
-
-    <h2>12. Seller Responsibilities</h2>
-    <ul>
-      <li>Accurately describe items, including condition and known defects;</li>
-      <li>Use your own photos or properly licensed images, clearly showing the actual item;</li>
-      <li>Ship items promptly and provide valid tracking;</li>
-      <li>Comply with applicable consumer and product safety laws.</li>
-    </ul>
-
-    <h2>13. Buyer Responsibilities</h2>
-    <ul>
-      <li>Review listings carefully before purchasing;</li>
-      <li>Check compatibility and fitment for your vehicle;</li>
-      <li>Communicate respectfully with sellers;</li>
-      <li>Report suspected fraud or policy violations to Gear.</li>
-    </ul>
-
-    <h2>14. Liability</h2>
-    <p>Gear is provided on an "as is" and "as available" basis. To the maximum extent permitted by law, Gear disclaims all warranties, express or implied. Gear is not liable for any indirect, incidental, or consequential losses, including but not limited to loss arising from buyer/seller conduct or shipping issues. Gear is not responsible for outages, delays, or errors caused by third-party services such as Stripe or shipping carriers, to the maximum extent permitted by law.</p>
-    <p><strong>Payment methods:</strong> Stripe checkout may offer supported digital wallets (such as Apple Pay or Google Pay) when available on your device.</p>
-
-    <h2>15. Account Suspension</h2>
-    <p>We may suspend or terminate any account, or remove listings, at our reasonable discretion if we believe a user has violated these Terms, engaged in fraud, or created risk for other users.</p>
-
-    <h2>16. Account Deletion Restrictions During Investigations</h2>
-    <p>Users may not delete their Gear account while an investigation is active. Gear may temporarily block account deletion if:</p>
-    <ul>
-      <li>A fraud or scam investigation is in progress;</li>
-      <li>A buyer protection claim is open;</li>
-      <li>A chargeback or payment dispute is pending;</li>
-      <li>There are outstanding shipments or unresolved order issues;</li>
-      <li>The user has unpaid fees or a negative balance;</li>
-      <li>Gear's automated systems or payment partners have flagged the account for suspicious activity.</li>
-    </ul>
-    <p>Gear may preserve account and transaction data as needed to comply with financial regulations, fraud prevention requirements, payment partner rules, and law enforcement requests. Accounts may only become eligible for deletion once all investigations, disputes, and compliance checks are fully resolved.</p>
-
-    <h2>17. Changes to These Terms</h2>
-    <p>We may update these Terms from time to time. If we make material changes, we may notify you via the App or by email. Your continued use of Gear after changes take effect constitutes acceptance of the revised Terms.</p>
-
-    <h2>18. Contact</h2>
-    <p>For questions about these Terms, contact us at <strong>support@gearapp.com.au</strong>.</p>
+    <h2>18. General</h2>
+    <ol>
+      <li><strong>Changes.</strong> We may amend these Terms from time to time. We will give reasonable notice of material changes, and your continued use after they take effect constitutes acceptance.</li>
+      <li><strong>Governing law.</strong> These Terms are governed by the laws of South Australia and the Commonwealth of Australia, and you submit to the non-exclusive jurisdiction of the courts of South Australia.</li>
+      <li><strong>Severability.</strong> If any provision is void or unenforceable, it is severed and the remainder continues in force.</li>
+      <li><strong>Entire agreement; assignment; waiver.</strong> These Terms and the Privacy Policy are the entire agreement between us. We may assign these Terms on reasonable notice. A failure to enforce a provision is not a waiver of it.</li>
+      <li><strong>Contact.</strong> support@gearapp.com.au.</li>
+    </ol>
   </div>
 
   <!-- Footer -->
@@ -589,7 +531,7 @@
       <div class="footer-links">
         <a href="terms-of-service.html">Terms of Service</a>
         <a href="privacy-policy.html">Privacy Policy</a>
-        <a href="shipping-and-protection.html">Shipping &amp; Protection</a>
+        <a href="shipping-policy.html">Shipping Policy</a>
         <a href="contact.html">Contact</a>
         <a href="support.html">Support</a>
       </div>
